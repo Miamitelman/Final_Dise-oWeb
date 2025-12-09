@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@400;600;700&display=swap');
+
+:root {
+  --negro: #000;
+  --gris-claro: #f3f3f3;
+  --celeste-claro: #cfeff6;
+
+  --bs-btn-info-bg: var(--celeste-claro);
+  --bs-btn-info-border-color: var(--celeste-claro);
+  --bs-body-bg: #ffffff;
+
+  --font-body: 'Inter', sans-serif;
+  --font-title: 'Playfair Display', serif;
+}
+
+
+body {
+  font-family: var(--font-body);
+}
+
+h1, h2, h3 {
+  font-family: var(--font-title);
+}
+
+.brand-viaje {
+  font-family: var(--font-title);
+  font-size: 2rem;
+}
+
+.nav-link {
+  font-weight: 650;
+}
+
+img {
+  border-radius: 10px;
+}
+
+.presentacion img{
+    height: 220px;
+}
+
+.header-viaje{
+    background-color:#01b0d7 ;
+}
+
+.header-viaje a{
+    font-weight: 520;
+}
+
+
+.header-viaje .btn-secondary {
+  background-color: #cfeff6 !important; 
+  color:#0c86a1!important; 
+}
+
+.header-viaje .btn-secondary:hover{
+  background-color: #bdeff3 !important;
+}
+
+.servicios img{
+    height: 400px;
+}
+
+h1 {
+  font-size: 3.5rem; 
+  font-weight: 520;
+}
+
+h2 {
+  font-size: 2.5rem; 
+}
+
+#texto p{
+  font-size: 1.1rem; 
+}
+
+
+.footer {
+  background-color: #01b0d7 !important;
+  color: white;
+}
+
+.footer a {
+  text-decoration: none;
+  font-size: 17px;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+
+@media (max-width: 768px) {
+
+    body{
+      font-size: 14px;
+    }
+
+    h1{
+      font-size: 2.2rem;
+    }
+
+    h2{
+      font-size: 1.8rem;
+    }
+
+    .servicios img, .presentacion img{
+      width: 100%;
+      height: auto;
+    }
+
+    .text-start{
+      text-align: center !important;
+    }
+
+    .col-12.col-md-6, .col-12.col-md-6.col-lg-4{
+        width: 100%;
+    }
+
+    footer .col-md-4{
+      width: 100%;
+      text-align: center;
+      margin-bottom: 15px;
+    }
+}
+
